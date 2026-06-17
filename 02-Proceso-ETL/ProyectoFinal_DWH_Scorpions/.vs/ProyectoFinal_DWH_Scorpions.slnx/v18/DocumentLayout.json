@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jhael\\source\\repos\\ProyectoFinal_DWH_Scorpions\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{781D69AB-A318-8350-96D4-CA8D3C92E7FA}|ProyectoFinal_DWH_Scorpions\\ProyectoFinal_DWH_Scorpions.dtproj|C:\\Users\\Jhael\\source\\repos\\ProyectoFinal_DWH_Scorpions\\ProyectoFinal_DWH_Scorpions\\Package.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{781D69AB-A318-8350-96D4-CA8D3C92E7FA}|ProyectoFinal_DWH_Scorpions\\ProyectoFinal_DWH_Scorpions.dtproj|solutionrelative:ProyectoFinal_DWH_Scorpions\\Package.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Package.dtsx [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Jhael\\source\\repos\\ProyectoFinal_DWH_Scorpions\\ProyectoFinal_DWH_Scorpions\\Package.dtsx",
+              "RelativeDocumentMoniker": "ProyectoFinal_DWH_Scorpions\\Package.dtsx",
+              "ToolTip": "C:\\Users\\Jhael\\source\\repos\\ProyectoFinal_DWH_Scorpions\\ProyectoFinal_DWH_Scorpions\\Package.dtsx [Dise\u00F1o]",
+              "RelativeToolTip": "ProyectoFinal_DWH_Scorpions\\Package.dtsx [Dise\u00F1o]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABMAAAATCAYAAAByUDbMAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAALPSURBVDhPjVRLTxNRFP7KjC1MaW2kLS9RVNRktJpAiAtNjJK4sCaycGNcuGEhS38BYaGJazeuXJjgyoUk7kzE\u002BCAxYQPFsrClTOmLlr7b6bSd6Xjv7VjEWuBLTnLuOXO\u002B\u002B91z7lwTCF68fLM\u002BPDIqUr8TanUV6Vw\u002BJoWj829fPXuXScWzRqoJXdd5w8W4OIoBl8NYtUOKpvDh84pr1eefm5p\u002BbP7xaXExHNyIGGnAZDJ1GS6EHguO24SORvO2Xuux\u002B3enhjSdfyJO3HwwJo6fNcoZWmRHgapqSKbSSKezlxqc8Ii3WK8ZKYZ9ZDtZBWuhfMuUmgYpKTM/kKggW9YQ3IrA6eyDUq1OFIqlC0YpQ6tnFD6piI\u002BraYBrhp/e68E3fwZr4TJUTQNn7se0dwqFYgVLX5cRYF/toe2YukWAOnCGGfgmqW4lgxm5CJdnEg\u002B912HvFVj8X7SRmaoy\u002BESIGdR6M1bOsbUpFYFMQjqLtmPfMT2jdrgdFmMFOAQeN8QTLN5oEBIy/GIN0Ij/P\u002BxT1k\u002BIrpDCP9Zt5nDaLUA8ZcfYSTsGXVbkqkRXF0fvlVG1h0OnSVVUVaBU0wkRkFOAhoke6BAyOs2FL3EsfE8xy8oaFEJUJER5QkT2YoQq3UFv79yB05TJ31agighJhhIpOgrE1DodzBHI/p6mXKk3FRHLVIBkvg6/bxNR2YZhzx14Z57P3pp57cO52fe0tm2aTruFHa1CjF5eSpYnqgpkiuW6DqVSg3dyiHRMRyqruHn0upeWJdbAlrJfUgJSeBtKMYlaKQm1nIS0GUJ4M4hUOIhSLIh6ept9O\u002BAwo0/gwDU0qDW6axNMGX2rllfWkS\u002BWWLAjeAGc6yriuzLyRO5GKIftnbKRNMjC0lZgK5rUY/EdFuyEHpvT4rl9fmzF38AuaWIgUoCU2BPQflkOQvegCHFunT6ERqSJSuwn/POXfwOmpV7AE2wJ4QAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-06-17T01:16:07.07Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
